@@ -5,6 +5,10 @@
 
 We suggest to use the STIX-ORM either via a Poetry or Pyenv setup.
 
+## Set up your database
+
+Setup your TypeDB via docker container.
+
 ## Example with Pyenv
 
 First create a virtual environment:
