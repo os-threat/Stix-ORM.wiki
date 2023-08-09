@@ -7,7 +7,7 @@ We suggest to use the STIX-ORM either via a Poetry or Pyenv setup.
 
 ## Set up your database
 
-Setup your TypeDB via docker container.
+Setup your TypeDB by following this [instructions](https://typedb.com/docs/typedb/2.x/installation.html)
 
 ## Example with Pyenv
 
