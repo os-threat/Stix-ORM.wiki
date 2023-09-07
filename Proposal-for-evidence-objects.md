@@ -13,10 +13,10 @@ The following are extensions to the standard observed-data and sighting.
 
 ## Sighting
 * name: string the name of the alert
-* log: string the content of the alert
-* uuid: string the unique identifier in the origin system
-* source: string the origin of the alarm for example McAfee SIEM v12.0
-* product:string the product that detected as open vocab for example AV,EDR,IPS,SIEM etc
+* log: string (optional) the content of the alert
+* uuid: string (optional) the unique identifier in the origin system
+* source: (optional) string the origin of the alarm for example McAfee SIEM v12.0
+* product : string (optional) the product that detected as open vocab for example AV,EDR,IPS,SIEM etc
 * format:string an open vocab with known formats like syslog,json,text,LEEF,CEEF etc
 
 # Context
